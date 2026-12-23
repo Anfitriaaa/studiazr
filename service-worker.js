@@ -1,4 +1,4 @@
-const CACHE_NAME = "studiazr-pwa-v4-shell";
+const CACHE_NAME = "studiazr-pwa-v5-shell";
 const APP_SHELL = ["./", "./index.html", "./manifest.json", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-512-maskable.png"];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)));
